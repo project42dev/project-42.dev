@@ -50,9 +50,9 @@ repository governance documents.
   zoom behavior.
 - Preserve former public routes through the redirect inventory unless a reviewed
   compatibility decision explicitly replaces them.
-- Use the repository's conventional commit style. Project maintainers include the
-  applicable `AB#` reference in commits; external contributors may use the linked
-  GitHub issue.
+- Use the repository's conventional commit style. Maintainers and external contributors
+  may reference the linked GitHub issue as `project42dev/project-42.dev#<number>`.
+  Preserve existing Boards references for historical traceability.
 - Disclose material AI assistance and remain accountable for sources, licensing,
   security, accessibility, and correctness.
 
